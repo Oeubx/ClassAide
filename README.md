@@ -1,7 +1,7 @@
 # ClassAide
 
 ## Project Overview
-ClassAide is an AI-powered online classroom assistant designed to enhance synchronous online learning for both students and professors.
+ClassAide is an AI-powered online classroom assistant designed to enhance synchronous online learning for both attendees and speakers.
 
 The system acts as an intelligent companion during live online classes (e.g., Zoom, Google Meet, Microsoft Teams) by listening to discussions, understanding classroom context, recording important events, and providing real-time assistance.
 
@@ -12,7 +12,7 @@ Unlike a traditional note-taking application, ClassAide continuously observes cl
 ## Target Users
 We target two main user groups:
 - **Students / Attendees**: [Detailed Functionality](file:///c:/BiboyStuffs/ClassAide/docs/functionality/attendees.md)
-- **Professors / Instructors**: [Detailed Functionality](file:///c:/BiboyStuffs/ClassAide/docs/functionality/professor.md)
+- **Speakers / Instructors**: [Detailed Functionality](file:///c:/BiboyStuffs/ClassAide/docs/functionality/speakers.md)
 
 ---
 
@@ -24,10 +24,10 @@ We target two main user groups:
 - Notify students when their attention is required.
 - Help students keep track of discussions while multitasking with real-life responsibilities.
 
-### For Professors:
-- Improve visibility into student engagement.
-- Provide classroom analytics.
-- Monitor meeting participation and technical issues.
+### For Speakers:
+- Improve visibility into attendee engagement and activity.
+- Provide real-time participant tracking and classroom analytics.
+- Monitor connection latency and technical issues.
 
 ---
 
@@ -96,7 +96,7 @@ The project is expected to use:
 ## Important Philosophy
 ClassAide is **not intended to replace students during class**.
 
-Its purpose is to act as an intelligent classroom assistant that helps students stay informed and assists professors with classroom awareness while promoting responsible use of AI in education.
+Its purpose is to act as an intelligent classroom assistant that helps students stay informed and assists speakers with classroom awareness while promoting responsible use of AI in education.
 
 The AI should assist learning, not encourage academic dishonesty.
 

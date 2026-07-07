@@ -4,33 +4,29 @@ This document outlines the detailed features designed for students and meeting a
 
 ## Core Features
 
-### 1. Live Transcription
-- **Real-Time Transcription**: Transcribe the ongoing meeting/lecture in real time.
-- **Speaker Identification**: Identify and label different speakers in the classroom when possible.
-- **Searchable Transcript**: Provide the ability to search through transcripts during or after the lecture.
+### 1. Live Transcription & Interactive Notes Overlay
+- **Real-Time Transcription**: Transcribes the ongoing meeting/lecture in real time.
+- **Overlay Notes Widget**: A semi-transparent overlay that displays real-time transcriptions and summaries.
+- **Active Interactions**:
+  - **Viewing**: Real-time structured display of notes.
+  - **Searching**: Full-text search of current and past transcripts/summaries during the meeting.
+  - **Editing**: Users can manually correct, annotate, or expand on the AI-generated notes in real time.
 
-### 2. Meeting Recording
-- **Lecture Capture**: Record online classes (audio/video) for later review and review sessions.
+### 2. Smart QA Engine (Question & Recitation Assistance)
+- **Remark & Question Capture**: Instantly records specific questions, prompts, or remarks from the lecture.
+- **Note Querying (RAG)**: Query the meeting's previously captured notes to locate the answer.
+- **Web Search**: If the answer is not in the notes, trigger a real-time internet search to retrieve an answer immediately.
 
-### 3. AI Lecture Notes
-- **Structured Notes**: Generate well-structured, easy-to-read notes from the live lecture content.
-- **Highlight Concepts**: Automatically highlight important terms, formulas, and concepts discussed.
-- **Discussion Summaries**: Summarize ongoing discussions, debates, and Q&A sessions.
-- **Action Items & Deadlines**: Extract action items, homework assignments, and deadline dates automatically.
+### 3. Smart Attention Alerts (User Choice)
+- Alerts the user when the speaker calls their name, attendance is checked, or key events occur.
+- **Customizable Alerts**: The user can choose and configure how they are notified:
+  - Sound alerts (custom tones/volume)
+  - Desktop / push notifications
+  - Visual prompts / screen flashing
+  - Device vibration (for supported devices)
 
-### 4. Question Detection
-Detect when the professor asks a question, requests volunteers, or asks the class to respond. 
-- **AI Suggested Answer**: The AI prepares a suggested answer using the current lecture context to help the student formulate their response.
-
-### 5. Student Call Detection
-If the professor calls a student's name:
-- **Detection**: Detect the student's name from the audio stream.
-- **Immediate Notification**: Immediately alert the student via desktop notification, sound, or device vibration.
-
-### 6. Smart Notifications
-Notify students about key classroom events in real time:
-- Attendance checks
-- Start of quizzes
-- Assignment announcements
-- Mentioned deadlines
-- Important class reminders
+### 4. Text-to-Speech (TTS) Recitation
+Designed for attendees who cannot speak directly. When triggered, the assistant reads out the user's typed input:
+- **Scenario A: Microphone Limitations**: The user is in a noisy environment or has hardware issues and cannot open their mic.
+- **Scenario B: Anxiety & Hesitation**: The user wants to participate and recite but feels anxious or afraid of speaking up.
+- **Features**: Customizable voice settings, volume, and text pre-typing options.
