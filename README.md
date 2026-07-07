@@ -16,6 +16,11 @@ We target two main user groups:
 
 ---
 
+## Web Presence & Downloads
+Details regarding the project's website sections (Home, About) and distribution channels for various platforms (Web Extension, Windows/macOS Desktop, and Android/iOS Mobile) can be found in the [Website & Downloads Specification](file:///c:/BiboyStuffs/ClassAide/docs/website.md).
+
+---
+
 ## Primary Goals
 
 ### For Students:
