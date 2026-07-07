@@ -11,13 +11,13 @@ Unlike a traditional note-taking application, ClassAide continuously observes cl
 
 ## Target Users
 We target two main user groups:
-- **Students / Attendees**: [Detailed Functionality](file:///c:/BiboyStuffs/ClassAide/docs/functionality/attendees.md)
-- **Speakers / Instructors**: [Detailed Functionality](file:///c:/BiboyStuffs/ClassAide/docs/functionality/speakers.md)
+- **Students / Attendees**: [Detailed Functionality](docs/functionality/users/attendees.md)
+- **Speakers / Instructors**: [Detailed Functionality](docs/functionality/users/speakers.md)
 
 ---
 
 ## Web Presence & Downloads
-Details regarding the project's website sections (Home, About) and distribution channels for various platforms (Web Extension, Windows/macOS Desktop, and Android/iOS Mobile) can be found in the [Website & Downloads Specification](file:///c:/BiboyStuffs/ClassAide/docs/website.md).
+Details regarding the project's website sections (Home, About) and distribution channels for various platforms (Web Extension, Windows/macOS Desktop, and Android/iOS Mobile) can be found in the [Website & Downloads Specification](docs/website.md).
 
 ---
 
@@ -71,30 +71,12 @@ The system should be:
 
 ---
 
-## Technology Direction
-The project is expected to use:
+## System Architecture & Tech Stack
+ClassAide is organized as a local-first **Monorepo** using `pnpm` workspaces and Turborepo. It features high UI component reuse across multiple clients (Web Extension, Windows/macOS Desktop, and Android/iOS Mobile) by wrapping a static Next.js + Tailwind CSS export inside platform-specific native shells.
 
-### Frontend
-- **Framework**: Next.js (React, TypeScript)
-- **Styling**: TailwindCSS
-
-### Backend
-- **Framework**: FastAPI (Python)
-- **Database**: PostgreSQL
-- **Realtime**: WebSockets
-
-### AI
-- Large Language Models (LLMs)
-- Speech-to-Text
-- Retrieval-Augmented Generation (RAG)
-
-### Authentication
-- Clerk or Auth.js
-
-### Infrastructure
-- Docker
-- Kubernetes (future)
-- Cloud object storage
+*   **System Architecture**: [Architecture Specification](docs/architecture.md)
+*   **Technology Stack**: [Technology Stack Details](docs/techstack.md)
+*   **Web Presence & Landing Pages**: [Website & Downloads Design](docs/website.md)
 
 ---
 
